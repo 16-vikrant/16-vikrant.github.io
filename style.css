@@ -1,3 +1,4 @@
+@font-face{font-family:"Playfair Display";src:url(fonts/playfair-display-latin-400-italic.woff2) format("woff2");font-style:italic;font-weight:400;font-display:swap}
 @font-face{font-family:Schibsted;src:url(fonts/schibsted-grotesk-latin-wght-normal.woff2) format("woff2");font-weight:400 900;font-display:swap}
 :root{color-scheme:light dark;--bg:light-dark(#fff,#170b1f);--ink:light-dark(#1d1026,#f3ecf7);--soft:light-dark(#5d4f68,#bcadc8);--line:light-dark(#ddd2e4,#40304c);--link:light-dark(#6b2fa0,#c3a4ff);--mark:light-dark(#6b2fa0,#a77bff);--pale:light-dark(#efe4f3,#23102e);--deep:#23102e;--hot:#ff6a3d;--alm:light-dark(#0f5fc2,#6fb0ff);--fim:light-dark(#c41e58,#ff7fa5);--up:light-dark(#d9480f,#fa6436)}
 *{box-sizing:border-box;min-width:0}
@@ -80,4 +81,4 @@ footer .in{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-betwe
 @media(max-width:600px){nav a:first-child{margin-right:0}.rows li{grid-template-columns:minmax(0,1fr)}.facts{gap:14px}.facts span{font-size:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{nav,.hero figure{display:none}}
-.me{margin:0}.me figcaption{font-size:14px;color:var(--soft);margin-top:8px}
+.me{margin:0}.me figcaption{font:italic 400 13px/1.4 "Playfair Display",Georgia,serif;letter-spacing:.01em;color:var(--soft);margin-top:8px}
