@@ -81,3 +81,5 @@ footer .in{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-betwe
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{nav,.hero figure{display:none}}
 .me{margin:0}.me figcaption{font:400 19px/1.2 Italianno,"Snell Roundhand",cursive;color:var(--soft);margin-top:8px}
+.surfrow{margin-top:44px;align-items:center}.surfrow p+p{margin-top:16px}
+.surf svg{max-width:none}.surf figcaption{font-size:15px;line-height:1.5}
