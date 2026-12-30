@@ -80,3 +80,4 @@ footer .in{display:flex;flex-wrap:wrap;gap:12px 40px;justify-content:space-betwe
 @media(max-width:600px){nav a:first-child{margin-right:0}.rows li{grid-template-columns:minmax(0,1fr)}.facts{gap:14px}.facts span{font-size:14px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 @media print{nav,.hero figure{display:none}}
+.me{margin:0}.me figcaption{font-size:14px;color:var(--soft);margin-top:8px}
